@@ -1,0 +1,6 @@
+[macro]
+name = "sram_96x32"
+depth = 96
+width = 32
+read_latency = 1
+write_mask_granularity = 8
